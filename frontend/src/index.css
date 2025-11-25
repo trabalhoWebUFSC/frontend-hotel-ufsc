@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+  max-width: 100vw;
+}
+body.menu-open,
+html.menu-open {
+  overflow: hidden !important;
+  height: 100vh;
+}
+
+/* Guia Global pra estilizar */
+:root {
+  /* Cores Principais */
+  --cor-primaria-dourado: #a9802dac;
+  --cor-primaria-dourado-escuro: #d4af37;
+  --cor-secundaria-preto: #181b25;
+
+  /* Cores Neutras */
+  --cor-texto-claro: #ffffff;
+  --cor-texto-escuro: #333333;
+  --cor-fundo-claro: #ffffff;
+  --cor-fundo-cinza: #f4f4f4;
+
+  /* Fontes */
+  --fonte-titulos: "Playfair Display", serif;
+  --fonte-corpo: "Playfair Display", serif;
+
+  /* Sombras*/
+  --sombra-texto-escura: 1px 1px 5px rgba(0, 0, 0, 0.9);
+  --sombra-texto-clara: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+/* Estilos padrão para o corpo */
+body {
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo-claro);
+  color: var(--cor-texto-escuro);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Estilos padrão para títulos */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--fonte-titulos);
+  color: var(--cor-secundaria-preto);
+}
+
+/* Estilos links */
+a {
+  color: var(--cor-primaria-dourado-escuro);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+.App {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+*:focus {
+  outline: none;
+  box-shadow: none;
+}

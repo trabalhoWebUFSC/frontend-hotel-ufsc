@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.newsSection {
+  padding: 60px 0;
+  background-color: #fff;
+  font-family: "Poppins", sans-serif;
+  margin-bottom:140px;
+  border-top: #9c7848 2px solid;
+  
+  
+}
+
+
+.newsHeader {
+  margin-bottom: 60px;
+  
+}
+
+.headerTitles{
+    left:160px;
+    position:relative;
+    
+}
+
+.newsSubtitle {
+  color: #BF9766;
+  font-size: 24px;
+  font-weight: 200;
+  font-family: "Poppins", sans-serif;
+}
+
+.newsTitle {
+  font-size: 64px;
+  margin-top: 10px;
+  font-weight: 500;
+  font-family: "Forum", sans-serif;
+}
+
+
+
+.newsGrid {
+display: grid;
+  grid-template-columns: repeat(3, auto);
+  grid-template-areas:
+    "block1 block2 block5"
+    "block3 block4 block5";
+  column-gap: 160px;
+  row-gap: 50px; ;
+  justify-content: center;
+}
+
+
+
+.newsCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 3px;
+  padding-bottom: 15px;
+  transition: transform 0.3s ease;
+  width: 285px;
+display: flex;              
+  flex-direction: column;     
+  align-items: center;        
+  text-align: center;
+
+}
+
+.newsCard:hover {
+  transform: translateY(-4px);
+}
+
+
+.newsImage {
+  width: 100%;
+  height: 164px;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+
+.arrowBtn {
+  position: absolute;
+  bottom: 100px;
+  right: 10px;
+  background-color: #BDBDBD;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  transition: background 0.3s;
+  color:white;
+  
+}
+
+.arrowBtn:hover {
+  background-color: #888;
+}
+
+
+.newsInfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: #888;
+  font-size: 14px;
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  font-weight:200;
+  order:2;
+
+}
+
+.separator {
+  color: #bbb;
+}
+
+
+
+.block5 .newsImage {
+  width: 528px;
+  height: 396px;
+  object-fit: cover; 
+
+}
+
+.block1 .newsImage,
+.block2 .newsImage,
+.block3 .newsImage,
+.block4 .newsImage {
+  width: 284.5px;
+  height: 164px;
+  
+}
+
+.newsBlockTitle {
+    color:#818080;
+    font-family:"Forum", sans-serif;
+    font-size: 24px;
+    font-weight: 300;
+    order:1;
+    padding-top:16px;
+    border-bottom: #818080 1px solid;
+}
+
+.block1 { grid-area: block1; }
+.block2 { grid-area: block2; }
+.block3 { grid-area: block3; }
+.block4 { grid-area: block4; }
+.block5 { grid-area: block5; }
+
+
+.block5 .arrowBtn {
+    bottom:180px;
+    background-color: #BF9766;
+}
+
+.block5 .arrowBtn:hover {
+    background-color: #9c7848;
+}
+
+
+
+@media (max-width: 768px) {
+    .newsSection {
+        border-top: #9c7848 2px solid; 
+        padding: 40px 20px; 
+    }
+
+    .newsHeader {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+        margin-bottom: 30px;
+    }
+    
+    .headerTitles {
+        position: static;
+        text-align: center;
+        width: 100%;
+    }
+
+    .newsSubtitle {
+        font-size: 16px; 
+    }
+
+    .newsTitle {
+        font-size: 40px; 
+        text-align: center;
+        margin-top: 5px;
+    }
+    
+
+  .newsGrid {
+        display: grid;
+        grid-template-columns: 1fr; 
+        grid-template-areas: none; 
+        column-gap: 0;
+        row-gap: 40px; 
+        width: 100%;
+        max-width: 450px;
+    }
+    
+
+    .block1, .block2, .block3, .block4, .block5 {
+        grid-area: unset !important; 
+    }
+
+    .newsCard {
+        width: 100%; 
+        align-items: flex-start; 
+        text-align: left;
+    }
+
+    .newsImage {
+        height: auto;
+        width: 100% !important; 
+        height: auto !important;
+        max-height: 250px;
+    }
+
+
+    .block5 .newsImage {
+        width: 100% !important;
+        height: auto !important;
+    }
+
+  
+    .arrowBtn {
+        bottom: 100px; 
+        right: 8px;
+        padding: 10px;
+    }
+
+    .block5 .arrowBtn {
+      bottom: 100px; 
+    }
+    
+
+    .newsBlockTitle {
+        font-size: 20px;
+        padding-top: 10px;
+        width: 100%;
+        color: black; 
+        border-bottom: none;
+    }
+    
+ 
+    .newsInfo {
+        justify-content: flex-start; 
+        margin-top: 10px;
+    }
+}
+
+@media (min-width: 765px) and (max-width: 1024px) {
+      .newsSection {
+        padding: 60px 20px; 
+        margin-bottom: 80px; 
+    }
+
+    .newsHeader {
+        display: flex; 
+        justify-content: space-between; 
+        align-items: flex-end; 
+        margin-bottom: 40px;
+        max-width: 900px; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .headerTitles {
+        position: static; 
+        left: auto;
+    }
+
+    .newsTitle {
+        font-size: 48px; 
+    }
+
+
+    .newsGrid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); 
+        grid-template-areas:
+            "block1 block2"
+            "block3 block4"
+            "block5 block5"; 
+        column-gap: 30px; 
+        row-gap: 30px; 
+        justify-content: center;
+        max-width: 900px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .newsCard {
+        width: 100%; 
+        align-items: flex-start; 
+        text-align: left;
+    }
+
+    .newsBlockTitle {
+        font-size: 20px;
+        color: black;
+
+    }
+
+    .newsInfo {
+        justify-content: flex-start; 
+    }
+
+    .block1 .newsImage,
+    .block2 .newsImage,
+    .block3 .newsImage,
+    .block4 .newsImage {
+        width: 100%; 
+        height: 180px; 
+    }
+
+
+    .block5 {
+        grid-area: block5; 
+        width: 100%;
+    }
+
+    .block5 .newsImage {
+        width: 100%; 
+        height: 400px; 
+    }
+
+    .block5 .arrowBtn {
+        bottom: 100px; 
+    }
+
+}
+

@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Forum&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.promoImage {
+    z-index:1;
+}
+
+.promoImage2 {
+    z-index:2;
+}
+
+.promoContent { 
+    position: relative;
+    height: 400px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom:150px;
+}
+
+
+.promoImage , 
+ promoImage2 {
+    position:absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+
+.promoText {
+    display: flex;
+    gap: 100px; 
+    justify-content: center; 
+    align-items: center; 
+    position: absolute; 
+    z-index: 3;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%; 
+}
+    
+
+.promoH1 {
+    color:white;
+}
+
+.promoButton {
+    color: white;
+    border: none;
+    font-size: 23px;
+    cursor: pointer;
+    background-color: transparent;
+    font-family: 'Forum', sans-serif;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    transition: color 0.3s ease , border-color 0.3s ease; 
+
+}
+
+.promoButton:hover {
+    color: #BF9766;
+    border-color: #BF9766;   
+}
+
+
+.promoH1 {
+    font-family: "Forum", sans-serif;
+    font-weight: normal;
+    font-size: 64px;
+    width: 800px;    
+
+}
+
+@media (max-width: 768px) {
+    
+
+    .promoContent {
+        height: 300px; 
+        margin-bottom: 80px;
+    
+        
+    }
+
+    .promoText {
+        display: flex;
+        flex-direction: column; 
+        gap: 20px; 
+        width: 85%; 
+        
+        left: 50%;
+        transform: translate(-50%, -50%);
+        top: 50%; 
+        align-items: flex-start; 
+        justify-content: center;
+    }
+    
+    .promoH1 {
+        font-size: 36px; 
+        width: 100%; 
+        text-align: left; 
+        line-height: 1.2; 
+    }
+
+    .promoButton {
+        font-size: 18px; 
+        padding: 5px 10px;
+        width: fit-content; 
+    }
+    
+}
+
+@media (min-width: 780px) and (max-width: 1024px) {
+    .promoButton {
+        margin-top:50px;
+        width:190px;
+        height:50px;
+    }
+
+    
+}
+
